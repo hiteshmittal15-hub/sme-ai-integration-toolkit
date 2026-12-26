@@ -1,0 +1,5 @@
+invoice_id,date,customer,currency,amount,due_date,status
+DEMO-001,2026-01-01,Example Trading Co,USD,1250.50,2026-02-01,open
+DEMO-002,2026-01-10,Sample Imports Ltd,USD,500.00,2026-03-10,paid
+DEMO-003,2026-02-01,Example Domestic Buyer,INR,45000.00,2026-04-01,open
+DEMO-004,2026-02-02,Example Trading Co,USD,750.00,,open
